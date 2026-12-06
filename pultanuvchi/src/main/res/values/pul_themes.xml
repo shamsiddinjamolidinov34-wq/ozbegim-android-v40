@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pul tanuvchi ekrani: qora fon (kamera ko'rinishi), sariq urg'u rangi. -->
+    <style name="Theme.PulTanuvchi" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorAccent">#FFD54F</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

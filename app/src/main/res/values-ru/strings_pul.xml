@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Дополнение «Pul tanuvchi»: кнопка на главном экране и функция на экране ключей API -->
+    <string name="btn_pul">Pul tanuvchi: распознавание банкнот камерой (сум, манат, доллар, евро)</string>
+    <string name="keys_app_pul">Функции «Pul tanuvchi»</string>
+    <string name="kf_pul_ai">Распознавание банкнот с помощью ИИ (кнопка и автоматическая помощь)</string>
+</resources>

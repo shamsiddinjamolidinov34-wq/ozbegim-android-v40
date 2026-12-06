@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- “Pul tanuvchi” add-on: main-screen button and the feature on the API keys screen -->
+    <string name="btn_pul">Pul tanuvchi: read banknote values with the camera (som, manat, dollar, euro)</string>
+    <string name="keys_app_pul">“Pul tanuvchi” features</string>
+    <string name="kf_pul_ai">Banknote recognition with AI (button and automatic help)</string>
+</resources>

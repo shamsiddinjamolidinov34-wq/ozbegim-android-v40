@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.21: API keys (shared vault), extra buttons on the main screen, features that depend on keys -->
+    <string name="pref_open_keys">API keys</string>
+    <string name="pref_open_keys_summary">Keys for Claude, Gemini, ChatGPT, Grok and other services. You can add at least five keys for each.</string>
+    <string name="pref_xai_model">Grok model</string>
+
+    <string name="btn_keys">API keys (add AI keys)</string>
+    <string name="btn_barchasi">Barchasi bittada: questions and answers, audio narration, file analysis</string>
+    <string name="btn_youtube">YouTubeni endi tinglaymiz: listen to YouTube videos</string>
+    <string name="main_keys_none">No AI key has been added yet. Add one with the “API keys” button to unlock translation, questions and answers and other features.</string>
+    <string name="main_keys_some">Keys added (count per service): %1$s.</string>
+    <string name="addon_missing">This part of the app is missing. Please reinstall the app.</string>
+
+    <string name="keys_title">API keys</string>
+    <string name="keys_intro">The keys work in both O‘zbegim and “Barchasi bittada”: add them once. For each service you can add at least %1$d and up to %2$d keys. If one key fails (its limit is used up or it is wrong), the next one is tried automatically. Keys are stored encrypted on this device and are not included in backups or exports.</string>
+    <string name="keys_online_on">Online features: on.</string>
+    <string name="keys_online_off">Online features: off. Turn them on for O‘zbegim’s translation and screen description to work. Adding a key does not turn online mode on by itself. “Barchasi bittada” does not depend on it.</string>
+    <string name="keys_service_heading">%1$s: %2$d keys (up to %3$d)</string>
+    <string name="keys_slot_line">Key %1$d: %2$s</string>
+    <string name="keys_slot_limit">recently hit its limit</string>
+    <string name="keys_slot_invalid">recently rejected, it may be wrong</string>
+    <string name="keys_none_yet">No keys yet.</string>
+    <string name="keys_delete">Delete</string>
+    <string name="keys_delete_desc">Delete %1$s key %2$d</string>
+    <string name="keys_delete_confirm">Delete %1$s key %2$d (%3$s)? If you need it again, you will have to add it again.</string>
+    <string name="keys_deleted">Key deleted.</string>
+    <string name="keys_input_hint">%1$s: new key (paste it here)</string>
+    <string name="keys_btn_add">Add key: %1$s</string>
+    <string name="keys_added">Key saved: %1$s, slot %2$d.</string>
+    <string name="keys_add_empty">Enter or paste a key first.</string>
+    <string name="keys_add_full">All %2$d slots for %1$s are used. Delete one key first.</string>
+    <string name="keys_add_odd">The key does not look like the usual format, but it was saved. If it does not work, check it.</string>
+    <string name="keys_btn_site">Where to get a %1$s key: %2$s</string>
+    <string name="keys_custom_note">The address and model of another (OpenAI-compatible) service are entered in the “AI and online features” screen. Only O‘zbegim uses this service.</string>
+    <string name="keys_name_custom">Other service</string>
+
+    <string name="keys_features_title">Features that depend on keys</string>
+    <string name="keys_features_intro">These features open up depending on the keys you have added.</string>
+    <string name="keys_app_ozbegim">O‘zbegim features</string>
+    <string name="keys_app_barchasi">“Barchasi bittada” features</string>
+    <string name="keys_feature_open">%1$s: available (%2$s)</string>
+    <string name="keys_feature_free">%1$s: available, no key needed</string>
+    <string name="keys_feature_closed">%1$s: not available. Needs a key for %2$s</string>
+    <string name="keys_feature_online_off">%1$s: you have a key (%2$s), but online features are off. Turn them on in settings</string>
+    <string name="keys_or">or</string>
+    <string name="keys_btn_open_barchasi">Open “Barchasi bittada”</string>
+
+    <string name="kf_ozb_translate">Translation (selected text and automatic translation)</string>
+    <string name="kf_ozb_describe">Screen and image description</string>
+    <string name="kf_qa">Questions and answers (short and detailed)</string>
+    <string name="kf_image_read">Image analysis</string>
+    <string name="kf_pdf_scan">Reading scanned PDFs</string>
+    <string name="kf_audio_text">Text from audio and speech</string>
+    <string name="kf_video">Understanding video</string>
+    <string name="kf_image_make">Image creation</string>
+    <string name="kf_voices_cloud">Audio narration with cloud voices</string>
+    <string name="kf_voices_free">Audio narration with Microsoft and device voices</string>
+
+    <!-- 0.9.22: live key test, a clear reason when a limit runs out -->
+    <string name="keys_project_note">Note: Gemini limits are counted per Google PROJECT, not per key. Keys from the same project share one limit, so get keys from different projects if you want the next key to help when the daily limit runs out.</string>
+    <string name="keys_btn_test">Test keys: do they work?</string>
+    <string name="keys_btn_reset_limits">Clear limit marks</string>
+    <string name="keys_limits_reset">Limit marks cleared. Keys will be used in turn again.</string>
+    <string name="keytest_title">Key test</string>
+    <string name="keytest_quick">Quick test: key, text and image (uses little limit)</string>
+    <string name="keytest_full">Full test: also voice, image creation, audio and files (uses more limit)</string>
+    <string name="keytest_no_keys">Add a key first.</string>
+    <string name="keytest_busy">The test is still running. Please wait.</string>
+    <string name="keytest_running">Test started. Results will appear here one by one.</string>
+    <string name="keytest_done">Test finished.</string>
+    <string name="keytest_line">%1$s, key %2$d, %3$s: %4$s</string>
+    <string name="keytest_ok">works</string>
+    <string name="keytest_item_list">key check</string>
+    <string name="keytest_item_text">text (translation, questions and answers)</string>
+    <string name="keytest_item_vision">image (screen description, image analysis, scanned PDF)</string>
+    <string name="keytest_item_tts">cloud voice</string>
+    <string name="keytest_item_image">image creation</string>
+    <string name="keytest_item_audio">audio to text</string>
+    <string name="keytest_item_files">file upload (video, large PDF)</string>
+    <string name="keytest_s_limit_day">daily limit used up, resets at about %1$s</string>
+    <string name="keytest_s_limit_min">per-minute limit, try again shortly</string>
+    <string name="keytest_s_noquota">this feature is not offered in free mode (limit zero)</string>
+    <string name="keytest_s_invalid">key rejected: wrong or revoked</string>
+    <string name="keytest_s_aq">Google did not accept this key (ACCESS_TOKEN_TYPE_UNSUPPORTED). Create the key again at aistudio.google.com/apikey</string>
+    <string name="keytest_s_credit">no balance or credit on the account</string>
+    <string name="keytest_s_model">model not found: %1$s</string>
+    <string name="keytest_s_noaccess">key is valid but has no access to model %1$s</string>
+    <string name="keytest_s_network">network error, check the internet</string>
+    <string name="keytest_s_server">service is busy right now (code %1$d)</string>
+    <string name="keytest_s_region">service is not available in this region</string>
+    <string name="keytest_s_skipped">skipped</string>
+    <string name="keytest_s_other">error (code %1$d): %2$s</string>
+    <string name="ai_problem_limit_day">The daily limit of all keys is used up. The limit resets at %1$s. A new key from another project works right away.</string>
+    <string name="ai_problem_limit_minute">Requests were sent too often (per-minute limit). Try again shortly.</string>
+    <string name="ai_problem_key_invalid">The key was rejected. Check the key on the API keys screen.</string>
+    <string name="ai_problem_key_aq">Google did not accept this key. Create the key again at aistudio.google.com/apikey and add the new one.</string>
+    <string name="ai_problem_credit">The account has no balance or credit left. Top up on the service site or add another key.</string>
+    <string name="ai_problem_server">The service is busy right now. Try again shortly.</string>
+    <string name="ai_problem_model">The selected model was not found. Check the model in the Artificial intelligence settings.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 15 (O'zbegim targetSdk 35): ekran qirgacha cho'zilmasin. Bu ekran qo'lda qurilgan va tizim panellari
+         ostiga tushib qolgan tugmalarni bosib bo'lmaydi, shuning uchun eski (panel ostida emas) joylashuv saqlanadi. -->
+    <style name="Theme.Tinglash" parent="@android:style/Theme.Material.Light">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

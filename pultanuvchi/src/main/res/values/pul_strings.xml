@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pul tanuvchi (O'zbegim ichidagi qo'shimcha). Matnlar faqat o'zbekcha: ilova ovozi ham o'zbekcha gapiradi.
+         Barcha nomlar pul_ bilan boshlanadi: O'zbegimning o'z resurslari bilan to'qnashmasligi uchun. -->
+    <string name="pul_app_name">Pul tanuvchi</string>
+
+    <!-- Ekranning eng yuqorisida doim turadigan ogohlantirish -->
+    <string name="pul_disclaimer">Bu ilova pulning miqdorini aniqlashga xizmat qiladi. Pulning haqiqiy yoki haqiqiy emasligini aniqlash maʼsuliyati oʻzingizda qoladi.</string>
+
+    <string name="pul_starting">Kamera ishga tushmoqda…</string>
+    <string name="pul_ready">Kamera tayyor. Pulni kameraga 15–20 santimetr masofadan tuting.</string>
+    <string name="pul_paused">Toʻxtatildi. Davom ettirish tugmasini bosing.</string>
+    <string name="pul_resumed">Davom etmoqda. Pulni kameraga tuting.</string>
+    <string name="pul_probably">Ehtimol,</string>
+    <string name="pul_nothing_to_repeat">Hozircha natija yoʻq.</string>
+
+    <string name="pul_hint_none">Pul koʻrinmayapti. Kamerani pulga 15–20 santimetr yaqinlashtiring.</string>
+    <string name="pul_hint_found">Pul topildi, lekin qiymati aniq oʻqilmadi. Pulni tekis ushlab, sekin aylantiring.</string>
+    <string name="pul_hint_several">Bir nechta pul koʻrinmoqda. Pullarni bittadan koʻrsating.</string>
+    <string name="pul_hint_dark">Qorongʻi. Yoritishni yaxshilang yoki chiroqni yoqing.</string>
+    <string name="pul_hint_identity">Raqam koʻrindi, lekin qaysi valyuta ekani aniqlanmadi. Pulning yozuvlari bor tomonini koʻrsating, masalan dollarda «United States of America» yozuvi bor tomonini.</string>
+    <string name="pul_torch_auto">Qorongʻi, shuning uchun chiroq yoqildi.</string>
+    <string name="pul_no_flash">Bu telefonda chiroq yoʻq.</string>
+
+    <string name="pul_camera_denied">Kameraga ruxsat berilmadi. Ilova ruxsatsiz ishlay olmaydi. Qayta urinish uchun Takrorlash tugmasini bosing.</string>
+    <string name="pul_camera_error">Kamerani ishga tushirib boʻlmadi.</string>
+    <string name="pul_text_unavailable">Matn aniqlash ishga tushmadi, shuning uchun ilova pulni oʻzi taniy olmaydi. Gemini kaliti qoʻshilgan boʻlsa, «Sunʼiy intellekt bilan aniqlash» tugmasidan foydalaning. Boʻlmasa ilovani qayta oʻrnating yoki Oʻzbegimning xatolar jurnalini yuboring.</string>
+
+    <string name="pul_btn_repeat">Takrorlash</string>
+    <string name="pul_btn_torch_on">Chiroqni yoqish</string>
+    <string name="pul_btn_torch_off">Chiroqni oʻchirish</string>
+    <string name="pul_btn_pause">Toʻxtatish</string>
+    <string name="pul_btn_resume">Davom ettirish</string>
+    <string name="pul_btn_menu">Menyu</string>
+    <string name="pul_btn_ai">Sunʼiy intellekt bilan aniqlash</string>
+    <string name="pul_close">Yopish</string>
+
+    <string name="pul_menu_title">Menyu</string>
+    <string name="pul_menu_gallery">Galereyadan rasm tanlash</string>
+    <string name="pul_menu_voice_on">Ilova ovozini yoqish</string>
+    <string name="pul_menu_voice_off">Ilova ovozini oʻchirish</string>
+    <string name="pul_menu_alphabet">Alifbo: hozirgi / yangi</string>
+    <string name="pul_menu_about">Dastur haqida</string>
+
+    <string name="pul_voice_on_msg">Ilova ovozi yoqildi.</string>
+    <string name="pul_voice_off_msg">Ilova ovozi oʻchirildi.</string>
+    <string name="pul_alphabet_new_on">Yangi alifbo yoqildi. Matnlar endi ö, ğ, ş, ç harflari bilan yoziladi.</string>
+    <string name="pul_alphabet_old_on">Hozirgi alifbo yoqildi. Matnlar endi oʻ, gʻ, sh, ch bilan yoziladi.</string>
+
+    <string name="pul_gallery_working">Rasm tekshirilmoqda…</string>
+    <string name="pul_gallery_none">Rasmda pul qiymati aniqlanmadi.</string>
+    <string name="pul_gallery_error">Rasmni ochib boʻlmadi.</string>
+
+    <string name="pul_menu_repeat_on">Pulni takrorlab aytishni yoqish</string>
+    <string name="pul_menu_repeat_off">Pulni takrorlab aytishni oʻchirish</string>
+    <string name="pul_menu_unit_on">Valyuta birligini (soʻm) aytishni yoqish</string>
+    <string name="pul_menu_unit_off">Valyuta birligini (soʻm) aytishni oʻchirish</string>
+    <string name="pul_menu_ai_on">Sunʼiy intellekt yordamini yoqish (avtomatik)</string>
+    <string name="pul_menu_ai_off">Sunʼiy intellekt yordamini oʻchirish (avtomatik)</string>
+    <string name="pul_menu_ai_keys">Gemini kalitlari («API kalitlari» ekrani)</string>
+
+    <string name="pul_repeat_on_msg">Takrorlab aytish yoqildi. Pul koʻrinib turguncha qiymati qayta-qayta aytiladi.</string>
+    <string name="pul_repeat_off_msg">Takrorlab aytish oʻchirildi. Qiymat bir marta aytiladi.</string>
+    <string name="pul_unit_on_msg">Endi qiymat soʻm bilan aytiladi, masalan: ming soʻm.</string>
+    <string name="pul_unit_off_msg">Endi soʻmda faqat qiymat aytiladi, masalan: ming. Dollar, manat va yevroda valyuta nomi doim aytiladi.</string>
+
+    <string name="pul_ai_on_msg">Sunʼiy intellekt yordami yoqildi. Ilova pulni oʻzi taniy olmasa, kadr internet orqali Google Gemini xizmatiga yuboriladi.</string>
+    <string name="pul_ai_on_nokeys_msg">Sunʼiy intellekt yordami yoqildi, lekin Gemini kaliti hali qoʻshilmagan. Menyudagi «Gemini kalitlari» boʻlimidan kalit qoʻshing.</string>
+    <string name="pul_ai_off_msg">Sunʼiy intellekt yordami oʻchirildi. Rasm avtomatik ravishda internetga yuborilmaydi.</string>
+
+    <string name="pul_ai_checking">Internet orqali tekshirilmoqda…</string>
+    <string name="pul_ai_none">Sunʼiy intellekt ham pulni aniqlay olmadi. Pulni tekis ushlab, yaqinroq koʻrsating.</string>
+    <string name="pul_ai_no_keys">Gemini kaliti qoʻshilmagan. Menyudagi «Gemini kalitlari» boʻlimidan kalit qoʻshing.</string>
+    <string name="pul_ai_need_scan">Kamera hozir ishlamayapti. Davom ettirish tugmasini bosing yoki kamera ruxsatini tekshiring.</string>
+    <string name="pul_ai_err_net">Internet yoʻq, sunʼiy intellekt yordami ishlamadi.</string>
+    <string name="pul_ai_err_key">Google kaliti qabul qilinmadi. «API kalitlari» ekranida kalitni tekshiring yoki yangisini qoʻshing.</string>
+    <string name="pul_ai_err_key_aq">Google bu kalitni qabul qilmadi. aistudio.google.com/apikey sahifasida kalitni qaytadan yaratib, yangisini qoʻshing.</string>
+    <string name="pul_ai_err_quota">Google soʻrovlar limiti tugadi. Birozdan keyin qayta uriniladi.</string>
+    <string name="pul_ai_err_limit_day">Gemini kunlik limiti tugadi. Boshqa Google loyihasidan yangi kalit qoʻshing yoki limit tiklanishini kuting.</string>
+    <string name="pul_ai_err_credit">Gemini hisobida mablagʻ yoki kredit tugagan.</string>
+    <string name="pul_ai_err_server">Google xizmati hozir band. Birozdan keyin qayta uriniladi.</string>
+    <string name="pul_ai_err_region">Google bu joylashuvdan Gemini xizmatidan foydalanishga ruxsat bermayapti.</string>
+    <string name="pul_ai_err_other">Sunʼiy intellekt yordami ishlamadi.</string>
+    <string name="pul_ai_err_http">Sunʼiy intellekt yordami ishlamadi (xato kodi %1$d).</string>
+    <string name="pul_keys_missing">«API kalitlari» ekranini ochib boʻlmadi. Ilovani qayta oʻrnating.</string>
+
+    <string name="pul_about_text">Diqqat: bu ilova pulning miqdorini aniqlashga xizmat qiladi. Pulning haqiqiy yoki haqiqiy emasligini aniqlash maʼsuliyati oʻzingizda qoladi. Ilova pulning haqiqiyligini tekshirmaydi.\n\nPul tanuvchi kamera orqali banknotaning qiymatini oʻqib, ekran oʻquvchi oʻqiy oladigan matn sifatida chiqaradi. Taniladigan pullar: Oʻzbekiston soʻmi, Turkmaniston manati, AQSh dollari va yevro.\n\nHozirgi banknotalardagi yozuvlar ham, yangi alifbodagi (ö, ğ, ş, ç) yozuvlar ham taniladi.\n\nSoʻmdan boshqa pulda valyuta nomi doim aytiladi, masalan: yuz dollar. Dollar, manat va yevro faqat valyuta yozuvi (masalan, bank nomi) ham koʻringandagina ishonch bilan aytiladi; aks holda natija “Ehtimol, …” deb aytiladi. Raqam koʻrinib, valyuta yozuvi oʻqilmasa, ilova pulning yozuvli tomonini koʻrsatishni soʻraydi.\n\nPul koʻrinib turguncha qiymati takrorlab aytiladi. Buni, shuningdek soʻm soʻzini aytishni Menyudan yoqish yoki oʻchirish mumkin.\n\nIxtiyoriy: Oʻzbegimning «API kalitlari» ekranida Gemini kaliti qoʻshilgan boʻlsa, ilova pulni oʻzi taniy olmaganda kadrni internet orqali Google sunʼiy intellektiga yuboradi. Buning uchun Menyudan sunʼiy intellekt yordamini yoqing; undan tashqari, Sunʼiy intellekt bilan aniqlash tugmasi har qanday paytda soʻrovni oʻzingiz yuborishga imkon beradi. Yordam yoqilmaguncha va tugma bosilmaguncha rasm internetga yuborilmaydi.\n\nMaslahat: pulni tekis ushlang, yaxshi yoritilgan joyda kameraga 15–20 santimetr masofadan tuting, qiymat yozilgan burchakni va bank nomini koʻrsating. Dollarda «THE UNITED STATES OF AMERICA» yoki «FEDERAL RESERVE NOTE» yozuvi bor tomon eng yaxshi taniladi.</string>
+</resources>

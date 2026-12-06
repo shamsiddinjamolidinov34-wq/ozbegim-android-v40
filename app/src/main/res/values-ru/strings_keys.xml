@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.21: ключи API (общее хранилище), дополнительные кнопки на главном экране, функции, зависящие от ключей -->
+    <string name="pref_open_keys">Ключи API</string>
+    <string name="pref_open_keys_summary">Ключи Claude, Gemini, ChatGPT, Grok и других служб. Для каждой можно добавить не меньше пяти ключей.</string>
+    <string name="pref_xai_model">Модель Grok</string>
+
+    <string name="btn_keys">Ключи API (добавить ключи ИИ)</string>
+    <string name="btn_barchasi">Barchasi bittada: вопросы и ответы, озвучивание, анализ файлов</string>
+    <string name="btn_youtube">YouTubeni endi tinglaymiz: слушать видео YouTube</string>
+    <string name="main_keys_none">Ключ ИИ ещё не добавлен. Добавьте его кнопкой «Ключи API»: откроются перевод, вопросы и ответы и другие функции.</string>
+    <string name="main_keys_some">Добавлено ключей (по службам): %1$s.</string>
+    <string name="addon_missing">Эта часть приложения не найдена. Переустановите приложение.</string>
+
+    <string name="keys_title">Ключи API</string>
+    <string name="keys_intro">Ключи работают и в O‘zbegim, и в «Barchasi bittada»: достаточно добавить их один раз. Для каждой службы можно добавить от %1$d до %2$d ключей. Если один ключ не сработает (исчерпан лимит или он неверный), автоматически будет проверен следующий. Ключи хранятся на устройстве в зашифрованном виде и не попадают в резервные копии и экспорт.</string>
+    <string name="keys_online_on">Онлайн-функции: включены.</string>
+    <string name="keys_online_off">Онлайн-функции: выключены. Включите их, чтобы заработали перевод и описание экрана в O‘zbegim. Добавление ключа само по себе не включает онлайн-режим. «Barchasi bittada» от этого не зависит.</string>
+    <string name="keys_service_heading">%1$s: ключей — %2$d (максимум %3$d)</string>
+    <string name="keys_slot_line">Ключ %1$d: %2$s</string>
+    <string name="keys_slot_limit">недавно исчерпан лимит</string>
+    <string name="keys_slot_invalid">недавно отклонён, возможно, неверный</string>
+    <string name="keys_none_yet">Ключей пока нет.</string>
+    <string name="keys_delete">Удалить</string>
+    <string name="keys_delete_desc">Удалить ключ %2$d: %1$s</string>
+    <string name="keys_delete_confirm">Удалить ключ %2$d (%3$s) для %1$s? Если понадобится, его придётся добавить заново.</string>
+    <string name="keys_deleted">Ключ удалён.</string>
+    <string name="keys_input_hint">%1$s: новый ключ (вставьте сюда)</string>
+    <string name="keys_btn_add">Добавить ключ: %1$s</string>
+    <string name="keys_added">Ключ сохранён: %1$s, место %2$d.</string>
+    <string name="keys_add_empty">Сначала введите или вставьте ключ.</string>
+    <string name="keys_add_full">Для %1$s заняты все места (%2$d). Сначала удалите один ключ.</string>
+    <string name="keys_add_odd">Ключ выглядит необычно, но сохранён. Если не заработает, проверьте его.</string>
+    <string name="keys_btn_site">Где получить ключ %1$s: %2$s</string>
+    <string name="keys_custom_note">Адрес и модель другой (совместимой с OpenAI) службы вводятся на экране «ИИ и онлайн-функции». Эту службу использует только O‘zbegim.</string>
+    <string name="keys_name_custom">Другая служба</string>
+
+    <string name="keys_features_title">Функции, зависящие от ключей</string>
+    <string name="keys_features_intro">Эти функции открываются в зависимости от добавленных ключей.</string>
+    <string name="keys_app_ozbegim">Функции O‘zbegim</string>
+    <string name="keys_app_barchasi">Функции «Barchasi bittada»</string>
+    <string name="keys_feature_open">%1$s: доступно (%2$s)</string>
+    <string name="keys_feature_free">%1$s: доступно, ключ не нужен</string>
+    <string name="keys_feature_closed">%1$s: недоступно. Нужен ключ: %2$s</string>
+    <string name="keys_feature_online_off">%1$s: ключ есть (%2$s), но онлайн-функции выключены. Включите их в настройках</string>
+    <string name="keys_or">или</string>
+    <string name="keys_btn_open_barchasi">Открыть «Barchasi bittada»</string>
+
+    <string name="kf_ozb_translate">Перевод (выделенного текста и автоматический)</string>
+    <string name="kf_ozb_describe">Описание экрана и изображений</string>
+    <string name="kf_qa">Вопросы и ответы (краткие и подробные)</string>
+    <string name="kf_image_read">Анализ изображений</string>
+    <string name="kf_pdf_scan">Чтение отсканированных PDF</string>
+    <string name="kf_audio_text">Текст из аудио и речи</string>
+    <string name="kf_video">Понимание видео</string>
+    <string name="kf_image_make">Создание изображений</string>
+    <string name="kf_voices_cloud">Озвучивание облачными голосами</string>
+    <string name="kf_voices_free">Озвучивание голосами Microsoft и устройства</string>
+
+    <!-- 0.9.22: живая проверка ключей, понятная причина при исчерпании лимита -->
+    <string name="keys_project_note">Внимание: лимит Gemini считается не по ключу, а по ПРОЕКТУ Google. Ключи из одного проекта делят один лимит, поэтому, чтобы при исчерпании дневного лимита следующий ключ помог, получайте ключи из разных проектов.</string>
+    <string name="keys_btn_test">Проверить ключи: работают ли?</string>
+    <string name="keys_btn_reset_limits">Сбросить пометки лимитов</string>
+    <string name="keys_limits_reset">Пометки лимитов сброшены. Ключи снова используются по очереди.</string>
+    <string name="keytest_title">Проверка ключей</string>
+    <string name="keytest_quick">Быстрая проверка: ключ, текст и изображение (мало расходует лимит)</string>
+    <string name="keytest_full">Полная проверка: ещё голос, создание изображений, аудио и файлы (расходует больше лимита)</string>
+    <string name="keytest_no_keys">Сначала добавьте ключ.</string>
+    <string name="keytest_busy">Проверка ещё не закончилась. Подождите.</string>
+    <string name="keytest_running">Проверка началась. Результаты появятся здесь по очереди.</string>
+    <string name="keytest_done">Проверка завершена.</string>
+    <string name="keytest_line">%1$s, ключ %2$d, %3$s: %4$s</string>
+    <string name="keytest_ok">работает</string>
+    <string name="keytest_item_list">проверка ключа</string>
+    <string name="keytest_item_text">текст (перевод, вопросы и ответы)</string>
+    <string name="keytest_item_vision">изображение (описание экрана, анализ изображений, сканированные PDF)</string>
+    <string name="keytest_item_tts">облачный голос</string>
+    <string name="keytest_item_image">создание изображений</string>
+    <string name="keytest_item_audio">аудио в текст</string>
+    <string name="keytest_item_files">загрузка файлов (видео, большие PDF)</string>
+    <string name="keytest_s_limit_day">дневной лимит исчерпан, восстановится примерно в %1$s</string>
+    <string name="keytest_s_limit_min">минутный лимит, повторите чуть позже</string>
+    <string name="keytest_s_noquota">эта возможность не предоставляется в бесплатном режиме (лимит ноль)</string>
+    <string name="keytest_s_invalid">ключ не принят: неверный или отозван</string>
+    <string name="keytest_s_aq">Google не принял этот ключ (ACCESS_TOKEN_TYPE_UNSUPPORTED). Создайте ключ заново на aistudio.google.com/apikey</string>
+    <string name="keytest_s_credit">на счёте нет средств или кредита</string>
+    <string name="keytest_s_model">модель не найдена: %1$s</string>
+    <string name="keytest_s_noaccess">ключ действителен, но нет доступа к модели %1$s</string>
+    <string name="keytest_s_network">ошибка сети, проверьте интернет</string>
+    <string name="keytest_s_server">служба сейчас занята (код %1$d)</string>
+    <string name="keytest_s_region">служба недоступна в этом регионе</string>
+    <string name="keytest_s_skipped">пропущено</string>
+    <string name="keytest_s_other">ошибка (код %1$d): %2$s</string>
+    <string name="ai_problem_limit_day">Дневной лимит всех ключей исчерпан. Лимит обновится в %1$s. Если добавить новый ключ из другого проекта, он заработает сразу.</string>
+    <string name="ai_problem_limit_minute">Запросы отправлялись слишком часто (минутный лимит). Повторите чуть позже.</string>
+    <string name="ai_problem_key_invalid">Ключ не принят. Проверьте ключ на экране «Ключи API».</string>
+    <string name="ai_problem_key_aq">Google не принял этот ключ. Создайте ключ заново на aistudio.google.com/apikey и добавьте новый.</string>
+    <string name="ai_problem_credit">На счёте закончились средства или кредит. Пополните счёт на сайте службы или добавьте другой ключ.</string>
+    <string name="ai_problem_server">Служба сейчас занята. Повторите чуть позже.</string>
+    <string name="ai_problem_model">Выбранная модель не найдена. Проверьте модель в настройках «Искусственный интеллект».</string>
+</resources>

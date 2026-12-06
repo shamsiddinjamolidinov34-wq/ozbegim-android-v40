@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- «Pul tanuvchi» qo'shimchasi: bosh ekrandagi tugma va «API kalitlari» ekranidagi imkoniyat -->
+    <string name="btn_pul">Pul tanuvchi: kamera orqali banknota qiymatini aniqlash (so\'m, manat, dollar, yevro)</string>
+    <string name="keys_app_pul">«Pul tanuvchi» imkoniyatlari</string>
+    <string name="kf_pul_ai">Sun\'iy intellekt bilan banknota aniqlash (tugma va avtomatik yordam)</string>
+</resources>

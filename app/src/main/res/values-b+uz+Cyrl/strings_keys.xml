@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.21: API калитлари (умумий омбор), бош экрандаги қўшимча тугмалар, калитга боғлиқ имкониятлар -->
+    <string name="pref_open_keys">API калитлари</string>
+    <string name="pref_open_keys_summary">Claude, Gemini, ChatGPT, Grok ва бошқа хизматлар калитлари. Ҳар бирига камида бешта калит қўшиш мумкин.</string>
+    <string name="pref_xai_model">Grok модели</string>
+
+    <string name="btn_keys">API калитлари (сунъий интеллект калитларини қўшиш)</string>
+    <string name="btn_barchasi">Barchasi bittada: савол-жавоб, аудиолаштириш, файллар таҳлили</string>
+    <string name="btn_youtube">YouTubeni endi tinglaymiz: YouTube видеоларини тинглаш</string>
+    <string name="main_keys_none">Сунъий интеллект калити ҳали қўшилмаган. «API калитлари» тугмаси орқали қўшсангиз, таржима, савол-жавоб ва бошқа имкониятлар очилади.</string>
+    <string name="main_keys_some">Қўшилган калитлар сони: %1$s.</string>
+    <string name="addon_missing">Бу қўшимча илова қисми топилмади. Иловани қайта ўрнатинг.</string>
+
+    <string name="keys_title">API калитлари</string>
+    <string name="keys_intro">Калитлар Ўзбегимда ҳам, «Barchasi bittada»да ҳам ишлайди: бир марта қўшсангиз етарли. Ҳар бир хизмат учун камида %1$d та, энг кўпи билан %2$d та калит қўшиш мумкин. Бир калит ишламаса (лимити тугаган ёки нотўғри бўлса), кейингиси автоматик синаб кўрилади. Калитлар қурилмада шифрланган ҳолда сақланади ва захира нусха ёки экспортга кирмайди.</string>
+    <string name="keys_online_on">Онлайн имкониятлар: ёқилган.</string>
+    <string name="keys_online_off">Онлайн имкониятлар: ўчиқ. Ўзбегимнинг таржима ва экран тавсифи ишлаши учун уларни ёқинг. Калит қўшишнинг ўзи онлайн режимни ёқмайди. «Barchasi bittada» бунга боғлиқ эмас.</string>
+    <string name="keys_service_heading">%1$s: %2$d та калит (энг кўпи %3$d та)</string>
+    <string name="keys_slot_line">%1$d-калит: %2$s</string>
+    <string name="keys_slot_limit">яқинда лимитга етган</string>
+    <string name="keys_slot_invalid">яқинда рад этилган, нотўғри бўлиши мумкин</string>
+    <string name="keys_none_yet">Ҳали калит қўшилмаган.</string>
+    <string name="keys_delete">Ўчириш</string>
+    <string name="keys_delete_desc">%1$s, %2$d-калитни ўчириш</string>
+    <string name="keys_delete_confirm">%1$s, %2$d-калит (%3$s) ўчирилсинми? Керак бўлса, уни қайтадан қўшасиз.</string>
+    <string name="keys_deleted">Калит ўчирилди.</string>
+    <string name="keys_input_hint">%1$s: янги калит (шу ерга жойлаштиринг)</string>
+    <string name="keys_btn_add">Калит қўшиш: %1$s</string>
+    <string name="keys_added">Калит сақланди: %1$s, %2$d-ўрин.</string>
+    <string name="keys_add_empty">Аввал калитни киритинг ёки жойлаштиринг.</string>
+    <string name="keys_add_full">%1$s учун ҳамма ўрин банд (%2$d та). Аввал битта калитни ўчиринг.</string>
+    <string name="keys_add_odd">Калит одатдаги кўринишда эмас, лекин сақланди. Ишламаса, уни текширинг.</string>
+    <string name="keys_btn_site">%1$s калитини олиш саҳифаси: %2$s</string>
+    <string name="keys_custom_note">Бошқа (OpenAI билан мос) хизматнинг манзили ва модели «Сунъий интеллект ва онлайн имкониятлар» экранида киритилади. Бу хизматдан фақат Ўзбегим фойдаланади.</string>
+    <string name="keys_name_custom">Бошқа хизмат</string>
+
+    <string name="keys_features_title">Калитга боғлиқ имкониятлар</string>
+    <string name="keys_features_intro">Қўшган калитларингизга қараб қуйидаги имкониятлар очилади.</string>
+    <string name="keys_app_ozbegim">Ўзбегим имкониятлари</string>
+    <string name="keys_app_barchasi">«Barchasi bittada» имкониятлари</string>
+    <string name="keys_feature_open">%1$s: очиқ (%2$s)</string>
+    <string name="keys_feature_free">%1$s: очиқ, калит керак эмас</string>
+    <string name="keys_feature_closed">%1$s: ёпиқ. Керак: %2$s калити</string>
+    <string name="keys_feature_online_off">%1$s: калит бор (%2$s), лекин онлайн имкониятлар ўчиқ. Уларни созламаларда ёқинг</string>
+    <string name="keys_or">ёки</string>
+    <string name="keys_btn_open_barchasi">«Barchasi bittada»ни очиш</string>
+
+    <string name="kf_ozb_translate">Таржима (танланган матн ва автоматик таржима)</string>
+    <string name="kf_ozb_describe">Экран ва расм тавсифи</string>
+    <string name="kf_qa">Савол-жавоб (қисқа ва батафсил жавоб)</string>
+    <string name="kf_image_read">Расмни таҳлил қилиш</string>
+    <string name="kf_pdf_scan">Сканерланган PDF ни ўқиш</string>
+    <string name="kf_audio_text">Аудио ва овоздан матн олиш</string>
+    <string name="kf_video">Видеони тушуниш</string>
+    <string name="kf_image_make">Расм яратиш</string>
+    <string name="kf_voices_cloud">Булутли овозлар билан аудиолаштириш</string>
+    <string name="kf_voices_free">Microsoft ва қурилма овози билан аудиолаштириш</string>
+
+    <!-- 0.9.22: калитларни жонли синаш, лимит тугаганда аниқ сабаб айтиш -->
+    <string name="keys_project_note">Диққат: Gemini лимити калит бўйича эмас, Google ЛОЙИҲАСИ бўйича ҳисобланади. Бир лойиҳадан олинган калитлар битта лимитни баҳам кўради, шунинг учун кунлик лимит тугаганда кейинги калит ёрдам бериши учун калитларни турли лойиҳалардан олинг.</string>
+    <string name="keys_btn_test">Калитларни синаш: ишлаяптими?</string>
+    <string name="keys_btn_reset_limits">Лимит белгиларини тозалаш</string>
+    <string name="keys_limits_reset">Лимит белгилари тозаланди. Калитлар яна навбат билан ишлатилади.</string>
+    <string name="keytest_title">Калитларни синаш</string>
+    <string name="keytest_quick">Тез синаш: калит, матн ва расм (лимит кам сарфланади)</string>
+    <string name="keytest_full">Тўлиқ синаш: овоз, расм яратиш, аудио ва файл ҳам (кўпроқ лимит сарфланади)</string>
+    <string name="keytest_no_keys">Синаш учун аввал калит қўшинг.</string>
+    <string name="keytest_busy">Синов ҳали тугамади. Бироз кутинг.</string>
+    <string name="keytest_running">Синов бошланди. Натижалар бирин-кетин шу ерда чиқади.</string>
+    <string name="keytest_done">Синов тугади.</string>
+    <string name="keytest_line">%1$s, %2$d-калит, %3$s: %4$s</string>
+    <string name="keytest_ok">ишлаяпти</string>
+    <string name="keytest_item_list">калит текшируви</string>
+    <string name="keytest_item_text">матн (таржима, савол-жавоб)</string>
+    <string name="keytest_item_vision">расм (экран тавсифи, расм таҳлили, сканер PDF)</string>
+    <string name="keytest_item_tts">булутли овоз</string>
+    <string name="keytest_item_image">расм яратиш</string>
+    <string name="keytest_item_audio">аудиодан матн</string>
+    <string name="keytest_item_files">файл юклаш (видео, катта PDF)</string>
+    <string name="keytest_s_limit_day">кунлик лимит тугаган, тахминан соат %1$s да тикланади</string>
+    <string name="keytest_s_limit_min">дақиқалик лимит, бироздан кейин қайта уриниб кўринг</string>
+    <string name="keytest_s_noquota">бу имконият бепул режимда берилмайди (лимит нол)</string>
+    <string name="keytest_s_invalid">калит қабул қилинмади: нотўғри ёки бекор қилинган</string>
+    <string name="keytest_s_aq">Google бу калитни қабул қилмади (ACCESS_TOKEN_TYPE_UNSUPPORTED). aistudio.google.com/apikey саҳифасида калитни қайтадан яратинг</string>
+    <string name="keytest_s_credit">ҳисобда маблағ ёки кредит йўқ</string>
+    <string name="keytest_s_model">модель топилмади: %1$s</string>
+    <string name="keytest_s_noaccess">калит яроқли, лекин %1$s моделига рухсати йўқ</string>
+    <string name="keytest_s_network">тармоқ хатоси, интернетни текширинг</string>
+    <string name="keytest_s_server">хизмат ҳозир банд (код %1$d)</string>
+    <string name="keytest_s_region">хизмат бу минтақада мавжуд эмас</string>
+    <string name="keytest_s_skipped">ўтказиб юборилди</string>
+    <string name="keytest_s_other">хато (код %1$d): %2$s</string>
+    <string name="ai_problem_limit_day">Барча калитларнинг кунлик лимити тугаган. Лимит соат %1$s да янгиланади. Бошқа лойиҳадан янги калит қўшсангиз, дарров ишлайди.</string>
+    <string name="ai_problem_limit_minute">Сўровлар жуда тез-тез юборилди (дақиқалик лимит). Бироздан кейин қайта уриниб кўринг.</string>
+    <string name="ai_problem_key_invalid">Калит қабул қилинмади. «API калитлари» экранида калитни текширинг.</string>
+    <string name="ai_problem_key_aq">Google бу калитни қабул қилмади. aistudio.google.com/apikey саҳифасида калитни қайтадан яратиб, янгисини қўшинг.</string>
+    <string name="ai_problem_credit">Ҳисобда маблағ ёки кредит тугаган. Хизмат саҳифасида ҳисобни тўлдиринг ёки бошқа калит қўшинг.</string>
+    <string name="ai_problem_server">Хизмат ҳозир банд. Бироздан кейин қайта уриниб кўринг.</string>
+    <string name="ai_problem_model">Танланган модель топилмади. «Сунъий интеллект» созламаларида моделни текширинг.</string>
+</resources>

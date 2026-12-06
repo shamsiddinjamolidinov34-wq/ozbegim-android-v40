@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    O'zbegim ikonkasining oldingi qatlami (adaptive icon, 108x108 dp):
+    "O" harfi (halqa), uning o'ng tomonida ovoz to'lqinlari (nutq) va yuqorida o'zbek yozuvidagi "ʻ" (oʻ, gʻ) belgisi.
+    Bir xil chizma tizimning bir rangli (themed) ikonkasi uchun ham ishlatiladi (monochrome).
+
+    Joylashuv (Google Play qoidalari: markazlashgan logotip va xavfsiz zona):
+    chizmaning o'z chegara qutisi (25..82.4 x 23.9..77.2) 108x108 maydonning markazida emas edi (markazi 53.65, 50.55),
+    shuning uchun quyidagi guruh uni avval 0.97 marta kichraytiradi (markaz atrofida (54,54)), so'ng aniq markazga suradi:
+    bunda logotipning eng uzoq nuqtasi markazdan ~32.4 dp, ya'ni tizim niqobi kesmaydigan 66 dp xavfsiz doira (radius 33) ichida.
+    Siljish = chegara qutisi markazining og'ishi x kichraytirish: 0.35 x 0.97 = 0.34 va 3.45 x 0.97 = 3.35.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.97"
+        android:scaleY="0.97"
+        android:translateX="0.34"
+        android:translateY="3.35">
+
+        <!-- "O" halqasi: markazi (46,56), radiusi 17 -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M29,56 A17,17 0 1,0 63,56 A17,17 0 1,0 29,56"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="8" />
+
+        <!-- Ovoz to'lqinlari: ichki va tashqi yoy (halqa markazidan o'ng tomonga) -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M69.3,47 A25,25 0 0,1 69.3,65"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="4.5" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M76,40 A34,34 0 0,1 76,72"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="4.5" />
+
+        <!-- "ʻ" belgisi (okina): halqaning yuqori o'ng tomonida kichik tomchi -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M58,24 C61.5,24 63.5,26.6 63.5,29.5 C63.5,33 61,35.6 57.2,36.6 L56.4,34.4 C58.4,33.7 59.6,32.4 59.8,30.6 C58,31 55.6,29.9 55.6,27.2 C55.6,25.4 56.7,24 58,24 Z" />
+    </group>
+</vector>

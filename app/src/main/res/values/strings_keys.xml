@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.21: API kalitlari (umumiy ombor), bosh ekrandagi qo'shimcha tugmalar, kalitga bog'liq imkoniyatlar -->
+    <string name="pref_open_keys">API kalitlari</string>
+    <string name="pref_open_keys_summary">Claude, Gemini, ChatGPT, Grok va boshqa xizmatlar kalitlari. Har biriga kamida beshta kalit qo\'shish mumkin.</string>
+    <string name="pref_xai_model">Grok modeli</string>
+
+    <string name="btn_keys">API kalitlari (sun\'iy intellekt kalitlarini qo\'shish)</string>
+    <string name="btn_barchasi">Barchasi bittada: savol-javob, audiolashtirish, fayllar tahlili</string>
+    <string name="btn_youtube">YouTubeni endi tinglaymiz: YouTube videolarini tinglash</string>
+    <string name="main_keys_none">Sun\'iy intellekt kaliti hali qo\'shilmagan. «API kalitlari» tugmasi orqali qo\'shsangiz, tarjima, savol-javob va boshqa imkoniyatlar ochiladi.</string>
+    <string name="main_keys_some">Qo\'shilgan kalitlar soni: %1$s.</string>
+    <string name="addon_missing">Bu qo\'shimcha ilova qismi topilmadi. Ilovani qayta o\'rnating.</string>
+
+    <string name="keys_title">API kalitlari</string>
+    <string name="keys_intro">Kalitlar O\'zbegimda ham, «Barchasi bittada» da ham ishlaydi: bir marta qo\'shsangiz yetarli. Har bir xizmat uchun kamida %1$d ta, eng ko\'pi bilan %2$d ta kalit qo\'shish mumkin. Bir kalit ishlamasa (limiti tugagan yoki noto\'g\'ri bo\'lsa), keyingisi avtomatik sinab ko\'riladi. Kalitlar qurilmada shifrlangan holda saqlanadi va zaxira nusxa yoki eksportga kirmaydi.</string>
+    <string name="keys_online_on">Onlayn imkoniyatlar: yoqilgan.</string>
+    <string name="keys_online_off">Onlayn imkoniyatlar: o\'chiq. O\'zbegimning tarjima va ekran tavsifi ishlashi uchun ularni yoqing. Kalit qo\'shishning o\'zi onlayn rejimni yoqmaydi. «Barchasi bittada» bunga bog\'liq emas.</string>
+    <string name="keys_service_heading">%1$s: %2$d ta kalit (eng ko\'pi %3$d ta)</string>
+    <string name="keys_slot_line">%1$d-kalit: %2$s</string>
+    <string name="keys_slot_limit">yaqinda limitga yetgan</string>
+    <string name="keys_slot_invalid">yaqinda rad etilgan, noto\'g\'ri bo\'lishi mumkin</string>
+    <string name="keys_none_yet">Hali kalit qo\'shilmagan.</string>
+    <string name="keys_delete">O\'chirish</string>
+    <string name="keys_delete_desc">%1$s, %2$d-kalitni o\'chirish</string>
+    <string name="keys_delete_confirm">%1$s, %2$d-kalit (%3$s) o\'chirilsinmi? Kerak bo\'lsa, uni qaytadan qo\'shasiz.</string>
+    <string name="keys_deleted">Kalit o\'chirildi.</string>
+    <string name="keys_input_hint">%1$s: yangi kalit (shu yerga joylashtiring)</string>
+    <string name="keys_btn_add">Kalit qo\'shish: %1$s</string>
+    <string name="keys_added">Kalit saqlandi: %1$s, %2$d-o\'rin.</string>
+    <string name="keys_add_empty">Avval kalitni kiriting yoki joylashtiring.</string>
+    <string name="keys_add_full">%1$s uchun hamma o\'rin band (%2$d ta). Avval bitta kalitni o\'chiring.</string>
+    <string name="keys_add_odd">Kalit odatdagi ko\'rinishda emas, lekin saqlandi. Ishlamasa, uni tekshiring.</string>
+    <string name="keys_btn_site">%1$s kalitini olish sahifasi: %2$s</string>
+    <string name="keys_custom_note">Boshqa (OpenAI bilan mos) xizmatning manzili va modeli «Sun\'iy intellekt va onlayn imkoniyatlar» ekranida kiritiladi. Bu xizmatdan faqat O\'zbegim foydalanadi.</string>
+    <string name="keys_name_custom">Boshqa xizmat</string>
+
+    <string name="keys_features_title">Kalitga bog\'liq imkoniyatlar</string>
+    <string name="keys_features_intro">Qo\'shgan kalitlaringizga qarab quyidagi imkoniyatlar ochiladi.</string>
+    <string name="keys_app_ozbegim">O\'zbegim imkoniyatlari</string>
+    <string name="keys_app_barchasi">«Barchasi bittada» imkoniyatlari</string>
+    <string name="keys_feature_open">%1$s: ochiq (%2$s)</string>
+    <string name="keys_feature_free">%1$s: ochiq, kalit kerak emas</string>
+    <string name="keys_feature_closed">%1$s: yopiq. Kerak: %2$s kaliti</string>
+    <string name="keys_feature_online_off">%1$s: kalit bor (%2$s), lekin onlayn imkoniyatlar o\'chiq. Ularni sozlamalarda yoqing</string>
+    <string name="keys_or">yoki</string>
+    <string name="keys_btn_open_barchasi">«Barchasi bittada» ni ochish</string>
+
+    <string name="kf_ozb_translate">Tarjima (tanlangan matn va avtomatik tarjima)</string>
+    <string name="kf_ozb_describe">Ekran va rasm tavsifi</string>
+    <string name="kf_qa">Savol-javob (qisqa va batafsil javob)</string>
+    <string name="kf_image_read">Rasmni tahlil qilish</string>
+    <string name="kf_pdf_scan">Skanerlangan PDF ni o\'qish</string>
+    <string name="kf_audio_text">Audio va ovozdan matn olish</string>
+    <string name="kf_video">Videoni tushunish</string>
+    <string name="kf_image_make">Rasm yaratish</string>
+    <string name="kf_voices_cloud">Bulutli ovozlar bilan audiolashtirish</string>
+    <string name="kf_voices_free">Microsoft va qurilma ovozi bilan audiolashtirish</string>
+
+    <!-- 0.9.22: kalitlarni jonli sinash, limit tugaganda aniq sabab aytish -->
+    <string name="keys_project_note">Diqqat: Gemini limiti kalit bo\'yicha emas, Google LOYIHASI bo\'yicha hisoblanadi. Bir loyihadan olingan kalitlar bitta limitni baham ko\'radi, shuning uchun kunlik limit tugaganda keyingi kalit yordam berishi uchun kalitlarni turli loyihalardan oling.</string>
+    <string name="keys_btn_test">Kalitlarni sinash: ishlayaptimi?</string>
+    <string name="keys_btn_reset_limits">Limit belgilarini tozalash</string>
+    <string name="keys_limits_reset">Limit belgilari tozalandi. Kalitlar yana navbat bilan ishlatiladi.</string>
+    <string name="keytest_title">Kalitlarni sinash</string>
+    <string name="keytest_quick">Tez sinash: kalit, matn va rasm (limit kam sarflanadi)</string>
+    <string name="keytest_full">To\'liq sinash: ovoz, rasm yaratish, audio va fayl ham (ko\'proq limit sarflanadi)</string>
+    <string name="keytest_no_keys">Sinash uchun avval kalit qo\'shing.</string>
+    <string name="keytest_busy">Sinov hali tugamadi. Biroz kuting.</string>
+    <string name="keytest_running">Sinov boshlandi. Natijalar birin-ketin shu yerda chiqadi.</string>
+    <string name="keytest_done">Sinov tugadi.</string>
+    <string name="keytest_line">%1$s, %2$d-kalit, %3$s: %4$s</string>
+    <string name="keytest_ok">ishlayapti</string>
+    <string name="keytest_item_list">kalit tekshiruvi</string>
+    <string name="keytest_item_text">matn (tarjima, savol-javob)</string>
+    <string name="keytest_item_vision">rasm (ekran tavsifi, rasm tahlili, skaner PDF)</string>
+    <string name="keytest_item_tts">bulutli ovoz</string>
+    <string name="keytest_item_image">rasm yaratish</string>
+    <string name="keytest_item_audio">audiodan matn</string>
+    <string name="keytest_item_files">fayl yuklash (video, katta PDF)</string>
+    <string name="keytest_s_limit_day">kunlik limit tugagan, taxminan soat %1$s da tiklanadi</string>
+    <string name="keytest_s_limit_min">daqiqalik limit, birozdan keyin qayta urinib ko\'ring</string>
+    <string name="keytest_s_noquota">bu imkoniyat bepul rejimda berilmaydi (limit nol)</string>
+    <string name="keytest_s_invalid">kalit qabul qilinmadi: noto\'g\'ri yoki bekor qilingan</string>
+    <string name="keytest_s_aq">Google bu kalitni qabul qilmadi (ACCESS_TOKEN_TYPE_UNSUPPORTED). aistudio.google.com/apikey sahifasida kalitni qaytadan yarating</string>
+    <string name="keytest_s_credit">hisobda mablag\' yoki kredit yo\'q</string>
+    <string name="keytest_s_model">model topilmadi: %1$s</string>
+    <string name="keytest_s_noaccess">kalit yaroqli, lekin %1$s modeliga ruxsati yo\'q</string>
+    <string name="keytest_s_network">tarmoq xatosi, internetni tekshiring</string>
+    <string name="keytest_s_server">xizmat hozir band (kod %1$d)</string>
+    <string name="keytest_s_region">xizmat bu mintaqada mavjud emas</string>
+    <string name="keytest_s_skipped">o\'tkazib yuborildi</string>
+    <string name="keytest_s_other">xato (kod %1$d): %2$s</string>
+    <string name="ai_problem_limit_day">Barcha kalitlarning kunlik limiti tugagan. Limit soat %1$s da yangilanadi. Boshqa loyihadan yangi kalit qo\'shsangiz, darrov ishlaydi.</string>
+    <string name="ai_problem_limit_minute">So\'rovlar juda tez-tez yuborildi (daqiqalik limit). Birozdan keyin qayta urinib ko\'ring.</string>
+    <string name="ai_problem_key_invalid">Kalit qabul qilinmadi. «API kalitlari» ekranida kalitni tekshiring.</string>
+    <string name="ai_problem_key_aq">Google bu kalitni qabul qilmadi. aistudio.google.com/apikey sahifasida kalitni qaytadan yaratib, yangisini qo\'shing.</string>
+    <string name="ai_problem_credit">Hisobda mablag\' yoki kredit tugagan. Xizmat sahifasida hisobni to\'ldiring yoki boshqa kalit qo\'shing.</string>
+    <string name="ai_problem_server">Xizmat hozir band. Birozdan keyin qayta urinib ko\'ring.</string>
+    <string name="ai_problem_model">Tanlangan model topilmadi. «Sun\'iy intellekt» sozlamalarida modelni tekshiring.</string>
+</resources>

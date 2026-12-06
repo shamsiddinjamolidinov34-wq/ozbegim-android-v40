@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tts_engine_label">O‘zbegim</string>
+    <string name="tts_engine_settings_title">O‘zbegim speech engine</string>
+    <string name="tts_btn_off">O‘zbegim speech engine: not the preferred engine. Press to make it the preferred engine</string>
+    <string name="tts_btn_on">O‘zbegim speech engine: it is the preferred engine. Press to switch back to the previous engine</string>
+    <string name="tts_dialog_title">Speech engine</string>
+    <string name="tts_need_backend">O‘zbegim does not synthesize voices itself: it uses the voice of another text-to-speech engine on your phone (for example RHVoice) and prepares the text with its own rules. No other text-to-speech engine was found on this phone. Install RHVoice or another engine first.</string>
+    <string name="tts_msg_already">O‘zbegim is already the preferred engine.</string>
+    <string name="tts_msg_done">Done. O‘zbegim is now the preferred engine.</string>
+    <string name="tts_msg_restored">The previous speech engine has been restored.</string>
+    <string name="tts_msg_auto_started">Opening text-to-speech settings. O‘zbegim will be selected as the preferred engine. Please do not touch the screen.</string>
+    <string name="tts_msg_failed">Could not select it automatically. The settings are open: choose O‘zbegim under Preferred engine and press OK on the warning.</string>
+    <string name="tts_msg_need_service">The O‘zbegim screen reader service is not turned on, so it cannot select the engine automatically. Text-to-speech settings will open: choose O‘zbegim under Preferred engine.</string>
+    <string name="tts_msg_open_failed">Could not open text-to-speech settings. Open Text-to-speech output in your phone settings yourself.</string>
+    <string name="tts_msg_pick_manually">The previous engine is unknown. Text-to-speech settings will open: choose the engine you want under Preferred engine.</string>
+    <string name="pref_tts_engine">O‘zbegim speech engine (for the system)</string>
+    <string name="pref_tts_engine_summary">Make O‘zbegim the phone\'s preferred text-to-speech engine and adjust it</string>
+    <string name="tts_act_intro">When O‘zbegim is the preferred text-to-speech engine, every app that speaks (TalkBack, e-book readers, navigation) sends its text to O‘zbegim. O‘zbegim prepares the text with its own Uzbek rules (Cyrillic, Latin and new Latin scripts, numbers, Roman numerals, phone numbers) and passes it to another engine installed on this phone, which produces the voice. Nothing is sent over the network.</string>
+    <string name="tts_act_status_on">Status: O‘zbegim is the phone\'s preferred engine. Voice engine: %1$s.</string>
+    <string name="tts_act_status_off">Status: the phone\'s preferred engine is now: %1$s. O‘zbegim is not selected yet.</string>
+    <string name="tts_act_unknown">unknown</string>
+    <string name="tts_act_backend_title">Voice engine behind O‘zbegim</string>
+    <string name="tts_act_backend_none">No other text-to-speech engine was found. Install RHVoice or another engine.</string>
+    <string name="tts_act_backend_none_short">not found</string>
+    <string name="tts_act_backend_auto">Choose the voice engine automatically</string>
+    <string name="tts_act_backend_choose">Voice engine: %1$s</string>
+    <string name="tts_act_backend_saved">Saved: %1$s</string>
+    <string name="tts_act_current_mark">%1$s (selected)</string>
+    <string name="tts_act_rules_on">O‘zbegim text rules for other apps: on. Press to turn off</string>
+    <string name="tts_act_rules_off">O‘zbegim text rules for other apps: off. Press to turn on</string>
+    <string name="tts_act_sample">Listen to a sample through the O‘zbegim engine</string>
+    <string name="tts_act_sample_failed">The O‘zbegim engine did not start or the Uzbek language was not found. Check the voice engine.</string>
+    <string name="tts_act_adb_title">Instant switching (optional)</string>
+    <string name="tts_act_adb_text">If you run this command once from a computer, the button works instantly without opening settings:</string>
+    <string name="tts_act_adb_granted">Permission granted: the button works instantly.</string>
+    <string name="tts_act_adb_copy">Copy the ADB command</string>
+    <string name="tts_act_adb_copied">Copied</string>
+
+    <!-- 0.9.12 (v27): emphasis switch in the system engine settings -->
+    <string name="tts_act_prosody_on">Read with emphasis: on. Press to turn off</string>
+    <string name="tts_act_prosody_off">Read with emphasis: off (fluent, no pauses). Press to turn on</string>
+    <!-- 0.9.25 (v40): TalkBack + O'zbegim ovozi tartibini yoqish (core/TalkBackMode) -->
+    <string name="tkm_title">TalkBack + O‘zbegim voice (recommended setup)</string>
+    <string name="tkm_intro">In this setup TalkBack handles gestures, focus and activating controls, while O‘zbegim speaks as the preferred engine: Uzbek text rules, numbers as words, the RHVoice voice. When TalkBack is on, the O‘zbegim screen reader steps aside into standby on its own (time, battery and sound cues keep working) and returns when TalkBack is turned off. First make O‘zbegim the preferred engine with the button above, then turn TalkBack on.</string>
+    <string name="tkm_status_on">Status: TalkBack is on.</string>
+    <string name="tkm_status_off">Status: TalkBack is off.</string>
+    <string name="tkm_status_none">Status: TalkBack was not found on this phone (it needs Google\'s Android Accessibility Suite app).</string>
+    <string name="tkm_btn_enable">Turn TalkBack on</string>
+    <string name="tkm_btn_disable">Turn TalkBack off (go back to the O‘zbegim screen reader)</string>
+    <string name="tkm_msg_enabled">TalkBack is on. The O‘zbegim screen reader goes into standby.</string>
+    <string name="tkm_msg_already">TalkBack is already on.</string>
+    <string name="tkm_msg_opened">Accessibility settings opened: choose TalkBack and turn it on.</string>
+    <string name="tkm_msg_opened_off">Accessibility settings opened: choose TalkBack and turn it off.</string>
+    <string name="tkm_msg_disabled">TalkBack is off. The O‘zbegim screen reader continues.</string>
+    <string name="tkm_msg_not_installed">TalkBack was not found. The Google Play page opens: install Android Accessibility Suite.</string>
+    <string name="tkm_msg_need_own_reader">The O‘zbegim screen reader service is not enabled. TalkBack was not turned off, because the phone would go silent.</string>
+    <string name="tkm_msg_failed">Could not do it. Change it yourself in the Accessibility settings.</string>
+</resources>

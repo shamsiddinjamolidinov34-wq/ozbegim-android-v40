@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ruxsatlar O'zbegim manifestiga o'zi qo'shiladi. SCHEDULE_EXACT_ALARM (maxSdkVersion bilan) va TTS_SERVICE "queries"
+         bu yerda takrorlanmaydi: ikkalasi O'zbegimning o'z manifestida bor (maxSdkVersion qiymati birlashtirishda to'qnashmasligi uchun). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Limit tugab to'xtagan audiolashtirish limit qayta ochilganda o'zi davom etishi uchun -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+
+    <!-- Application, FileProvider va ilova belgisi O'zbegimning o'z manifestida. Hamma komponent ":barchasi" jarayonida ishlaydi:
+         PDF/MP3 bilan ishlashdagi xato yoki xotira yetishmasligi O'zbegim ekran o'quvchi xizmatiga ta'sir qilmaydi. -->
+    <application>
+
+        <!-- LAUNCHER filtri yo'q: ochish O'zbegim asosiy ekranidagi tugma orqali. "Ulashish" va "Ochish" filtrlari saqlangan. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/barchasi_app_name"
+            android:launchMode="singleTask"
+            android:process=":barchasi"
+            android:theme="@style/Theme.App"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Boshqa ilovalardan matn yoki fayl ulashib yuborish uchun -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <!-- «Ochish» (Open with): fayl menejeri, yuklab olingan fayllar va boshqa ilovalardan har qanday fayl (video, audio, rasm, hujjat...) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <!-- Turi aniqlanmagan fayllar uchun -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".KeepAliveService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"
+            android:process=":barchasi" />
+
+        <service
+            android:name=".VoiceService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"
+            android:process=":barchasi" />
+
+        <receiver
+            android:name=".VoiceResumeReceiver"
+            android:exported="false"
+            android:process=":barchasi">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- «Pul tanuvchi» қўшимчаси: бош экрандаги тугма ва «API калитлари» экранидаги имконият -->
+    <string name="btn_pul">Pul tanuvchi: камера орқали банкнота қийматини аниқлаш (сўм, манат, доллар, евро)</string>
+    <string name="keys_app_pul">«Pul tanuvchi» имкониятлари</string>
+    <string name="kf_pul_ai">Сунъий интеллект билан банкнота аниқлаш (тугма ва автоматик ёрдам)</string>
+</resources>

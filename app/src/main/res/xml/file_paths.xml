@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ilovadagi yagona FileProvider (${applicationId}.files) yo'llari. Qo'shimchalar ham shuni ishlatadi:
+     "Barchasi bittada" tayyor matn/audio fayllarni, kamera suratini va jurnalni files/ va cache/ ichidan ulashadi,
+     "YouTubeni endi tinglaymiz" xato jurnalini files/ dan yuboradi. Kalitlar ombori (noBackupFilesDir) bu yerga kirmaydi. -->
+<paths>
+    <cache-path name="shared" path="shared/" />
+    <files-path name="files" path="." />
+    <cache-path name="cache" path="." />
+</paths>

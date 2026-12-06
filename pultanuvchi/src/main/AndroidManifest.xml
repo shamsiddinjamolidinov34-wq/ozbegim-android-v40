@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Kamera faqat banknotani o'qish uchun ishlatiladi; ruxsat Pul tanuvchi ochilganda so'raladi. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
+    <!-- INTERNET va VIBRATE O'zbegimning o'z manifestida bor. Application, ilova belgisi va FileProvider ham u yerda.
+         Pul tanuvchi alohida jarayonda (":pul") ishlaydi: kamera yoki matn aniqlash qulasa ham ekran o'quvchi xizmatiga
+         (O'zbegimning asosiy jarayoni) tegmaydi. LAUNCHER belgisi yo'q: faqat bosh ekrandagi tugma orqali ochiladi. -->
+    <application>
+        <activity
+            android:name="uz.pultanuvchi.MainActivity"
+            android:exported="false"
+            android:label="@string/pul_app_name"
+            android:launchMode="singleTop"
+            android:process=":pul"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.PulTanuvchi" />
+    </application>
+</manifest>
